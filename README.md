@@ -1,16 +1,23 @@
-## Hi there 👋
+# Wsp, Ikeerzei
 
-<!--
-**Ikeerzei/Ikeerzei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**18 · Spain**
 
-Here are some ideas to get you started:
+Just spending a little time on his PC, gets curious about random things and likes turning ideas into projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- Currently studying DAM (Multiplatform App Development) and getting deeper into the world of programming.
+- I like experimenting, trying new things and building stuff of my own.
+- Into gaming, technology and AI.
+
+### currently working on
+
+**WorldMarketAI**
+
+One of my personal projects. More ideas coming soon...
+
+**Personal Portfolio**
+
+Currently working on bringing it to life.
+
+---
