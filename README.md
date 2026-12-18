@@ -1,4 +1,4 @@
-# Wsp, Ikeerzei
+# Ikeerzei.
 
 **18 · Spain**
 
