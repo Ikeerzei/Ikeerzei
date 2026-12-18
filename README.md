@@ -102,21 +102,30 @@ Currently working on bringing it to life.
 
 ---
 
+
+<div align="center">
+
+---
+
 ## 05 / CONNECT
 
 <sub>GET IN CONTACT</sub>
 
 <br/><br/>
 
-<a href="https://discord.com/app">
-<img src="https://img.shields.io/badge/CONTACT%20ME%20ON%20DISCORD-000000?style=for-the-badge&logo=discord&logoColor=white" height="42" />
+<a href="https://discord.com/users/508278209960345620">
+<img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=FFFFFF" width="230" height="55" />
 </a>
 
 <br/><br/>
 
-**@iker_zei**
+**@ikeer_zei**
 
-<br/><br/><br/>
+<br/>
+
+<sub>Feel free to reach out.</sub>
+
+<br/><br/>
 
 *Turning ideas into projects, one step at a time.*
 
@@ -125,3 +134,4 @@ Currently working on bringing it to life.
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=30&section=footer&stroke=FFFFFF&strokeWidth=1" width="100%" />
 
 </div>
+
