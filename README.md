@@ -1,27 +1,21 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=180&section=header&text=IKEERZEI.&fontSize=65&fontColor=FFFFFF&fontAlignY=43&desc=DEVELOPER%20IN%20PROGRESS&descSize=13&descColor=AAAAAA&descAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=170&section=header&text=IKEERZEI.&fontSize=55&fontColor=FFFFFF&fontAlignY=42&desc=DEVELOPER%20IN%20PROGRESS%20%7C%20%E9%96%8B%E7%99%BA%E4%B8%AD&descSize=11&descAlignY=70&stroke=FFFFFF&strokeWidth=1" width="100%" />
 
 <br/>
 
-<sub> 18 · Spain</sub>
-
-<br/><br/>
+**18 · Spain**
 
 Just spending a little time on his PC, gets curious about random things and likes turning ideas into projects.
 
-<br/><br/>
+<br/>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+---
 
-</div>
+### 01 / ABOUT ME
 
-<h3 align="center">01 / ABOUT ME</h3>
-
-<div align="center">
 <sub>PERSONAL INTRODUCTION</sub>
-</div>
 
 <br/>
 
@@ -31,25 +25,21 @@ Just spending a little time on his PC, gets curious about random things and like
 
 <br/>
 
-<div align="center">
+---
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-<h3>02 / CURRENT PROJECTS</h3>
+### 02 / CURRENT PROJECTS
 
 <sub>Things I'm building and experimenting with.</sub>
 
-<br/><br/>
+<br/>
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" align="center">
 
-**WORLDMARKETAI**
+### WORLDMARKETAI
 
-<br/>
-
-<sub>AI · BOT · PYTHON</sub>
+<img src="https://img.shields.io/badge/AI%20%26%20BOT-000000?style=for-the-badge&logo=python&logoColor=white" />
 
 <br/><br/>
 
@@ -58,17 +48,15 @@ One of my personal projects. More ideas coming soon...
 <br/><br/>
 
 <a href="https://github.com/Ikeerzei/WorldMarketAI">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-FFFFFF?style=for-the-badge&labelColor=000000&color=FFFFFF" />
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF&logoColor=000000" />
 </a>
 
 </td>
 <td width="50%" align="center">
 
-**PERSONAL PORTFOLIO**
+### PERSONAL PORTFOLIO
 
-<br/>
-
-<sub>WEB · PERSONAL PROJECT</sub>
+<img src="https://img.shields.io/badge/WEB%20%26%20PROJECT-000000?style=for-the-badge&logo=github&logoColor=white" />
 
 <br/><br/>
 
@@ -77,16 +65,18 @@ Currently working on bringing it to life.
 <br/><br/>
 
 <a href="https://github.com/Ikeerzei/Personal-Portfolio">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-FFFFFF?style=for-the-badge&labelColor=000000&color=FFFFFF" />
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF&logoColor=000000" />
 </a>
 
 </td>
 </tr>
 </table>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<br/>
 
-<h3>03 / TECHNOLOGIES & TOOLS</h3>
+---
+
+### 03 / TECHNOLOGIES & TOOLS
 
 <sub>TECH STACK</sub>
 
@@ -96,44 +86,40 @@ Currently working on bringing it to life.
 
 <br/><br/>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+---
 
-<h3>04 / GITHUB ACTIVITY</h3>
+### 04 / GITHUB ACTIVITY
 
 <sub>CONTRIBUTIONS & STATISTICS</sub>
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ikeerzei&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=BBBBBB&icon_color=FFFFFF&ring_color=FFFFFF" width="85%" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ikeerzei&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Ikeerzei&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF&ring_color=FFFFFF" width="100%" />
 
 <br/>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+---
 
-<h3>05 / CONNECT</h3>
+### 05 / CONNECT
 
 <sub>GET IN CONTACT</sub>
 
 <br/><br/>
 
-<a href="https://discord.com/users/508278209960345620">
-<img src="https://img.shields.io/badge/DISCORD-111111?style=for-the-badge&logo=discord&logoColor=FFFFFF" />
+<a href="https://discord.com/app">
+<img src="https://img.shields.io/badge/DISCORD-000000?style=for-the-badge&logo=discord&logoColor=FFFFFF" />
 </a>
 
 <br/><br/>
 
-<sub>@ikeer_zei</sub>
+<sub>@Iker_zei</sub>
+
+<br/><br/><br/>
+
+*Turning ideas into projects, one step at a time.*
 
 <br/><br/>
 
-<i>Turning ideas into projects, one step at a time.</i>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=55&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=35&section=footer&stroke=FFFFFF&strokeWidth=1" width="100%" />
 
 </div>
