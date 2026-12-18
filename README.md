@@ -2,7 +2,7 @@
 <!-- ==================== HEADER ==================== -->
 
 <p align="center">
-  <img src="./assets/banner.gif" width="100%" alt="IKEERZEI - Developer in progress"/>
+  <img src="./assets/bannr.gif" width="100%" alt="IKEERZEI - Developer in progress"/>
 </p>
 
 <p align="center">
