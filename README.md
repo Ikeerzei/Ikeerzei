@@ -20,6 +20,7 @@
 <!-- ==================== ABOUT ME ==================== -->
 
 <h2 align="center">01 / ABOUT ME</h2>
+
 <p align="center"><sub>PERSONAL INTRODUCTION</sub></p>
 
 - Currently studying DAM (Multiplatform App Development) and getting deeper into the world of programming.
@@ -33,6 +34,7 @@
 <!-- ==================== PROJECTS ==================== -->
 
 <h2 align="center">02 / CURRENT PROJECTS</h2>
+
 <p align="center"><sub>Things I'm building and experimenting with.</sub></p>
 
 <table align="center">
@@ -67,6 +69,7 @@
 <!-- ==================== TECHNOLOGIES ==================== -->
 
 <h2 align="center">03 / TECHNOLOGIES & TOOLS</h2>
+
 <p align="center"><sub>TECH STACK</sub></p>
 
 <br/>
@@ -82,6 +85,7 @@
 <!-- ==================== GITHUB ACTIVITY ==================== -->
 
 <h2 align="center">04 / GITHUB ACTIVITY</h2>
+
 <p align="center"><sub>CONTRIBUTIONS & STATISTICS</sub></p>
 
 <br/>
@@ -89,7 +93,7 @@
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=Ikeerzei&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF"
-    width="75%"
+    width="65%"
     alt="GitHub Statistics"
   />
 </p>
@@ -101,6 +105,7 @@
 <!-- ==================== CONTACT ==================== -->
 
 <h2 align="center">05 / CONNECT</h2>
+
 <p align="center"><sub>GET IN CONTACT</sub></p>
 
 <br/>
@@ -131,8 +136,14 @@
 
 <br/>
 
-<!-- ==================== FOOTER ==================== -->
+---
+
+<!-- ==================== ANIMATED FOOTER ==================== -->
 
 <p align="center">
-  <img src="./assets/footer.gif" width="100%" alt="Animated monochrome footer"/>
+  <img
+    src="./assets/footer.gif"
+    width="100%"
+    alt="Monochrome animated footer"
+  />
 </p>
