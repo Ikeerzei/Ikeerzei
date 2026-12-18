@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  Just spending a little time on this PC, gets curious about random things and likes turning ideas into projects.
+  Just spending time on this PC, gets curious about random things and likes turning ideas into projects.
 </p>
 
 <br/>
